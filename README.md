@@ -95,39 +95,36 @@ I'm a **CMA student (Stage 1 cleared)** who sits at the intersection of **financ
 <tr>
 <td width="33%" valign="top">
 
-### 📊 Sales Dashboard
-An interactive Excel dashboard to track sales performance at a glance.
+### 📊 Excel Sales Dashboard
+A class project that summarizes sample sales data with Excel charts and PivotTables.
 
-**Tools:** Excel, Pivot Tables, Slicers
-**Highlights:** KPI cards · dynamic charts · interactive filters
-
-[🔗 View Project](https://github.com/muhammed-razal-c/Project-on-airbnb-marketing)
+[🔗 View Project](https://github.com/muhammed-razal-c/Experimental_project)
 
 </td>
 <td width="33%" valign="top">
 
-### 📈 Financial Analysis
-Where my finance background meets data analytics.
-
-**Tools:** Excel / Power BI
-**Highlights:** Budget vs Actual · profit analysis · trend analysis
+### 📈 Employee Work-Life Balance Survey
+A Power BI report and presentation about work preferences, satisfaction, and professional development.
 
 [🔗 View Project](https://github.com/muhammed-razal-c/Real_world_Project)
 
 </td>
 <td width="33%" valign="top">
 
-### 🧹 Data Cleaning
-Turning messy raw data into analysis-ready datasets.
-
-**Tools:** Power Query, Excel
-**Highlights:** duplicate removal · missing values · formatting
+### 🛍️ Retail Sales Report
+A Power BI report with an embedded online-retail data model and quantity summaries.
 
 [🔗 View Project](https://github.com/muhammed-razal-c/Retail_sales)
 
 </td>
 </tr>
 </table>
+
+- [IPL 2025 Match Analysis](https://github.com/muhammed-razal-c/IPL_matches) — MySQL data cleaning and match analysis.
+- [Airbnb Marketing Case Study](https://github.com/muhammed-razal-c/Project-on-airbnb-marketing) — Brand positioning, trust, and marketing strategy.
+- [Python Learning Notebooks](https://github.com/muhammed-razal-c/python) — Fundamentals, exercises, and pandas practice.
+- [Microsoft Power Automate Basics](https://github.com/muhammed-razal-c/Power_automate) — A presentation on cloud flows and Google connectors.
+- [Data Analytics Overview](https://github.com/muhammed-razal-c/Data-analytics-overview) — A one-page introduction to the analysis workflow.
 
 ---
 
